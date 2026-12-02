@@ -2,7 +2,7 @@
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
-	<groupId>za.co.sindi</groupId>
+	<groupId>za.co.sindi.langchain4j.examples</groupId>
 	<artifactId>sindi-langchain4j-examples</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>pom</packaging>
@@ -50,26 +50,26 @@
 			</dependency>
 			
 			<dependency>
-			    <groupId>za.co.sindi</groupId>
+			    <groupId>za.co.sindi.langchain4j</groupId>
 			    <artifactId>sindi-langchain4j</artifactId>
 			    <version>${sindi-langchain4j.version}</version>
 			    <type>pom</type>
 			</dependency>
 			
 			<dependency>
-				<groupId>za.co.sindi</groupId>
+				<groupId>za.co.sindi.langchain4j</groupId>
 				<artifactId>sindi-langchain4j-spi</artifactId>
 				<version>${sindi-langchain4j.version}</version>
 			</dependency>
 			
 			<dependency>
-				<groupId>za.co.sindi</groupId>
+				<groupId>za.co.sindi.langchain4j</groupId>
 				<artifactId>sindi-langchain4j-portable-extension</artifactId>
 				<version>${sindi-langchain4j.version}</version>
 			</dependency>
 			
 			<dependency>
-				<groupId>za.co.sindi</groupId>
+				<groupId>za.co.sindi.langchain4j</groupId>
 				<artifactId>sindi-langchain4j-hugging-face</artifactId>
 				<version>${sindi-langchain4j.version}</version>
 			</dependency>

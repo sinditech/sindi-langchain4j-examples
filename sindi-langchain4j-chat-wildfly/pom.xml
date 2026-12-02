@@ -3,7 +3,7 @@
 	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
-		<groupId>za.co.sindi</groupId>
+		<groupId>za.co.sindi.langchain4j.examples</groupId>
 		<artifactId>sindi-langchain4j-examples</artifactId>
 		<version>0.0.1-SNAPSHOT</version>
 	</parent>
@@ -34,12 +34,12 @@
 		</dependency>
 		
 		<dependency>
-			<groupId>za.co.sindi</groupId>
+			<groupId>za.co.sindi.langchain4j</groupId>
 			<artifactId>sindi-langchain4j-portable-extension</artifactId>
 		</dependency>
 		
 		<dependency>
-			<groupId>za.co.sindi</groupId>
+			<groupId>za.co.sindi.langchain4j</groupId>
 			<artifactId>sindi-langchain4j-hugging-face</artifactId>
 		</dependency>
 	</dependencies>
